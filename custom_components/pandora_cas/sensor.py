@@ -24,7 +24,7 @@ ENTITY_CONFIGS = {
     "mileage": {
         ATTR_NAME: "mileage",
         ATTR_ICON: "mdi:map-marker-distance",
-        ATTR_DEVICE_CLASS: SensorDeviceClass.DISTANCE,  
+        ATTR_DEVICE_CLASS: SensorDeviceClass.DISTANCE,
         ATTR_UNITS: UnitOfLength.KILOMETERS,
         ATTR_DEVICE_ATTR: "mileage",
         ATTR_FORMATTER: lambda v: round(float(v), 2),
@@ -64,6 +64,15 @@ ENTITY_CONFIGS = {
         ATTR_UNITS: "₽",
         ATTR_IS_CONNECTION_SENSITIVE: False,
         ATTR_DEVICE_ATTR: "balance",
+        ATTR_FORMATTER: lambda v: round(float(v["value"]), 2),
+    },
+    "balance1": {
+        ATTR_NAME: "balance1",
+        ATTR_ICON: "mdi:cash",
+        ATTR_DEVICE_CLASS: SensorDeviceClass.MONETARY,
+        ATTR_UNITS: "₽",
+        ATTR_IS_CONNECTION_SENSITIVE: False,
+        ATTR_DEVICE_ATTR: "balance1",
         ATTR_FORMATTER: lambda v: round(float(v["value"]), 2),
     },
     "speed": {

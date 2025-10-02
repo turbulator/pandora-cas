@@ -53,6 +53,7 @@
 | sensor.`PANDORA_ID`_engine_temperature | Температура двигателя | °C |
 | sensor.`PANDORA_ID`_ambient_temperature | Уличная температура | °C |
 | sensor.`PANDORA_ID`_balance | Баланс СИМ-карты | ₽ |
+| sensor.`PANDORA_ID`_balance1 | Баланс СИМ-карты во внешнем слоте | ₽ |
 | sensor.`PANDORA_ID`_speed | Скорость | км/ч |
 | sensor.`PANDORA_ID`_engine_rpm | Обороты двигателя | ? |
 | sensor.`PANDORA_ID`_gsm_level | Уровень сигнала GSM | 0 - 3 |
